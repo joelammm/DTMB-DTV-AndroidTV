@@ -29,6 +29,7 @@ A commercial-grade **DTMB Digital Terrestrial TV Player** for **Android & Androi
 ## Download Latest APK (`v3.0.0.0`)
 
 - **Minimum Android Version**: Android 7.0 (API 24) — supports `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`
+- **GitHub Releases（推薦直連下載）**: [Download Latest Release APK](https://github.com/joelammm/DTMB-DTV-AndroidTV/releases/latest)
 - **Google Drive**: [Download DTV-3.0.0.0-20261223-1250.apk (Google Drive)](https://drive.google.com/file/d/1dSwLpEpB_pXF-3wGqat2OEOcI0Z9ho3H/view?usp=sharing)
 - **Baidu Netdisk（百度網盤）**: [下載 DTV-3.0.0.0-20261223-1250.apk（百度網盤）](https://pan.baidu.com/s/1HCaoo9GCIOsBCyycVrqIHQ?pwd=94mt) — 提取碼 / Extraction Code: `94mt`
 
